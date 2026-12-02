@@ -1,0 +1,20 @@
+<div class="row form-group">
+<!--
+==============================================================================================================
+
+Copyright (c) 2020 Retail Pro International, LLC. - All Rights Reserved.
+This source code is Proprietary and Confidential Information of Retail Pro International, LLC.
+
+==============================================================================================================
+-->
+
+  <div class="col-xs-12" ng-controller="ValidarClienteCtrl">
+    <label class="control-label" data-translate="531">Info 2</label>
+    <select name="info2" class="form-control" ng-disabled="false" data-permission="{{field.perm2customerseditinfomarkfields}}" ng-required="field.required" ng-model="field.service.active.info2" ng-change="cambiarDNI()" ng-blur="ValidarInfo2()">
+      <option value="3" >CI</option>
+      <option value="2" >RUT</option>
+      <option value="5" >Pasaporte</option>
+      <option value="4">Otros</option>
+      </select>
+  </div>
+</div>

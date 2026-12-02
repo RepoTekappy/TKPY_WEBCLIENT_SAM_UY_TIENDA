@@ -1,0 +1,107 @@
+
+
+<div class="modal-header">
+  <h3>{{modalOptions.headerText}}</h3>
+</div>
+<div class="modal-body"   ng-controller="ItemReturnIRSCtrl" ng-init="loadStores()">
+  <p>{{modalOptions.bodyText1}}</p>
+  <table cellpadding=1 cellspacin=1 border=0  with="100%">
+      <tr>
+          <td style='background-color:black;color:white' width="25%" >Folio</td>
+          <td style='background-color:black;color:white'  width="25%">Tipo Documento</td>
+          <td style='background-color:black;color:white'  width="25%">Tienda</td>
+          <td style='background-color:black;color:white'  width="25%">Fecha</td>
+      </tr>
+      <tr>
+        <td>
+          <input style="height:30px;width:100%;padding:center;" type="text"  width="20px"  ng-model="FolioFactOrg" id="FolioFactOrg"/>
+        </td>
+        <td>
+          <select style="height:30px;width:100%;padding:center;" ng-model="TipoDocOrig" id="TipoDocOrig" class="form-control ng-pristine ng-untouched ng-valid ng-not-empty">
+            <option label="101 e-Ticket" value="101 e-Ticket" selected="selected">101 e-Ticket</option>
+          </select>
+        </td>
+        <td>
+          <select style="height:30px;width:100%;padding:center;" id="Tienda" name="Tienda" class="form-control" ng-disabled="false" ng-model="Tienda" class="form-control ng-pristine ng-untouched ng-valid ng-not-empty">
+			<option label="Antara(9)" value="9" selected="">Antara(9)</option>
+			<option label="Antea Queretaro(26)" value="26" selected="">Antea Queretaro(26)</option>
+			<option label="Antea Queretaro(68)" value="68" selected="">Antea Queretaro(68)</option>
+			<option label="Atizapan(15)" value="15" selected="">Atizapan(15)</option>
+			<option label="Centro(22)" value="22" selected="">Centro(22)</option>
+			<option label="Company(250)" value="250" selected="">Company(250)</option>
+			<option label="Cuautitlan(18)" value="18" selected="">Cuautitlan(18)</option>
+			<option label="Expo.y Especiales(2)" value="2" selected="">Expo.y Especiales(2)</option>
+			<option label="Fashion Drive Mty(65)" value="65" selected="">Fashion Drive Mty(65)</option>
+			<option label="Forum Cuernavaca(27)" value="27" selected="">Forum Cuernavaca(27)</option>
+			<option label="Forum Culiacan(57)" value="57" selected="">Forum Culiacan(57)</option>
+			<option label="Galerias Coapa(7)" value="7" selected="">Galerias Coapa(7)</option>
+			<option label="Galerias Insurgentes(46)" value="46" selected="">Galerias Insurgentes(46)</option>
+			<option label="Galerias Metepec(56)" value="56" selected="">Galerias Metepec(56)</option>
+			<option label="Galerias Monterrey(4)" value="4" selected="">Galerias Monterrey(4)</option>
+			<option label="Galerias Queretaro(32)" value="32" selected="">Galerias Queretaro(32)</option>
+			<option label="Galerías Pachuca(59)" value="59" selected="">Galerías Pachuca(59)</option>
+			<option label="Guadalajara BL(23)" value="23" selected="">Guadalajara BL(23)</option>
+			<option label="Leon(20)" value="20" selected="">Leon(20)</option>
+			<option label="Lerma(19)" value="19" selected="">Lerma(19)</option>
+			<option label="Madero(36)" value="36" selected="">Madero(36)</option>
+			<option label="Monterrey(3)" value="3" selected="">Monterrey(3)</option>
+			<option label="Mty San Pedro(41)" value="41" selected="">Mty San Pedro(41)</option>
+			<option label="Multiplaza Aragon(31)" value="31" selected="">Multiplaza Aragon(31)</option>
+			<option label="Oasis Coyoacan(61)" value="61" selected="">Oasis Coyoacan(61)</option>
+			<option label="Outlet Azcapotzalco(64)" value="64" selected="">Outlet Azcapotzalco(64)</option>
+			<option label="Outlet Queretaro(50)" value="50" selected="">Outlet Queretaro(50)</option>
+			<option label="Outlet Toreo(44)" value="44" selected="">Outlet Toreo(44)</option>
+			<option label="Outlet Vía Vallejo(17)" value="17" selected="">Outlet Vía Vallejo(17)</option>
+			<option label="Parque Delta (12)" value="12" selected="">Parque Delta (12)</option>
+			<option label="Parque Duraznos(48)" value="48" selected="">Parque Duraznos(48)</option>
+			<option label="Parque Lindavista(25)" value="25" selected="">Parque Lindavista(25)</option>
+			<option label="Parque Tezontle(14)" value="14" selected="">Parque Tezontle(14)</option>
+			<option label="Parque Toreo(30)" value="30" selected="">Parque Toreo(30)</option>
+			<option label="Paseo Acoxpa(69)" value="69" selected="">Paseo Acoxpa(69)</option>
+			<option label="Perisur(8)" value="8" selected="">Perisur(8)</option>
+			<option label="Plaza Patria(37)" value="37" selected="">Plaza Patria(37)</option>
+			<option label="Plaza Satelite (5)" value="5" selected="">Plaza Satelite (5)</option>
+			<option label="Plaza Universidad(42)" value="42" selected="">Plaza Universidad(42)</option>
+			<option label="Puebla(11)" value="11" selected="">Puebla(11)</option>
+			<option label="Punta Norte(21)" value="21" selected="">Punta Norte(21)</option>
+			<option label="SAS(60)" value="60" selected="">SAS(60)</option>
+			<option label="Santa Fe BL(24)" value="24" selected="">Santa Fe BL(24)</option>
+			<option label="Selection(251)" value="251" selected="">Selection(251)</option>
+			<option label="TUMI Antea Queretaro(66)" value="66" selected="">TUMI Antea Queretaro(66)</option>
+			<option label="TUMI Fashion Drive Mty(63)" value="63" selected="">TUMI Fashion Drive Mty(63)</option>
+			<option label="TUMI Outlet Puebla(62)" value="62" selected="">TUMI Outlet Puebla(62)</option>
+			<option label="TUMI Outlet Punta Norte(58)" value="58" selected="">TUMI Outlet Punta Norte(58)</option>
+			<option label="TUMI Outlet Riviera Maya(67)" value="67" selected="">TUMI Outlet Riviera Maya(67)</option>
+			<option label="TUMI Perisur(49)" value="49" selected="">TUMI Perisur(49)</option>
+			<option label="TUMI Santa Fe(43)" value="43" selected="">TUMI Santa Fe(43)</option>
+			<option label="e-commerce(33)" value="33" selected="">e-commerce(33)</option>
+          </select>
+        </td>
+        <td>
+          <input style="height:30px;width:100%;padding:center;" type="date" id="start" name="fechaOrig" ng-model="fechaOrig" width="100" 
+            value="{{modalOptions.Date}}"
+            min="2010-01-01" >
+        </td>
+      </tr>
+      <tr>
+        <td colspan="3"><font color="red">{{modalOptions.errorValidacion}}</td>
+        <td align="right"><button type="button" class="btn btn-primary" data-ng-click="modalOptions.buscar(FolioFactOrg,TipoDocOrig,fechaOrig,Tienda);">Buscar</button></td>
+      </tr>
+      <tr>
+        <td colspan="3" ng-bind-html="formattedMessage">
+          <div id="textboxIRS-container">
+            {{modalOptions.ItemsIRS}}
+          </div>
+        </td>
+      </tr>
+  </table>
+  
+    
+   
+</div>
+<div class="modal-footer">
+  <button type="button" class="btn" 
+          data-ng-click="modalOptions.close()">{{modalOptions.closeButtonText}}</button>
+  <button class="btn btn-primary" 
+          data-ng-click="modalOptions.ok();">{{modalOptions.actionButtonText}}</button>
+</div>

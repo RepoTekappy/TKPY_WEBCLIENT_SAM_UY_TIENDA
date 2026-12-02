@@ -1,0 +1,28 @@
+<div class="container-fluid">
+    <div class="row">
+      <div class="form-group">
+        <div class="col-xs-12">
+          <p class="form-control-static">
+            <span data-translate="2213">Favor ingrese su nombre de usuario y una contraseña para permitir el acceso.</span>
+          </p>
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="col-xs-4 text-right">
+          <span data-translate="1011">Nombre de usuario</span>:
+        </label>
+        <div class="col-xs-8">
+          <input type="text" name="overrideUser" id="overrideUser" class="form-control" ng-required="true" ng-model="form.username" />
+        </div>
+      </div>
+      <div class="col-xs-4 text-right">
+        <p class="form-control-static">
+          <strong><span data-translate="1212">Contraseña</span>:</strong>
+        </p>
+      </div>
+      <div class="col-xs-8">
+        <input type="password" autocomplete="off" name="overridePassword" id="overridePassword" class="form-control" ng-keydown="onEnterKeyPress($event)" ng-required="true" ng-model="form.password" />
+      </div>
+    </div>
+    <label class="control-label"></label>
+  </div>`

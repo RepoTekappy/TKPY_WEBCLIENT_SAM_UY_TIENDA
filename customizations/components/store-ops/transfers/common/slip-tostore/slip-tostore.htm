@@ -1,0 +1,20 @@
+<div>
+<!--
+==============================================================================================================
+
+Copyright (c) 2020 Retail Pro International, LLC. - All Rights Reserved.
+This source code is Proprietary and Confidential Information of Retail Pro International, LLC.
+
+==============================================================================================================
+-->
+
+    <label class="control-label" data-translate="4165">To Store</label><br>
+
+    <select ng-change="transferSlip.saveToStore();" ng-disabled="!transferSlip.isEdit||transferSlip.slip.status!==3" ng-model="transferSlip.slip.instoresid" class="form-control">
+        <option ng-repeat="store in transferSlip.to_stores" 
+                ng-if="!store.store_code.startsWith('000') && !store.store_code.startsWith('001')" 
+                value="{{store.sid}}">
+            {{store.store_code}} - {{store.store_name}}
+        </option>
+    </select>
+</div>
